@@ -1,0 +1,16 @@
+[project]
+name = "powder-xrd-v-a"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.6.0",
+    "mpl-interactions>=0.22.0",
+    "numpy>=1.23.0",
+    "openpyxl>=3.0.10",
+    "pandas>=1.5.0",
+    "pybaselines>=1.0.0",
+    "scipy>=1.9.0",
+    "seaborn>=0.12.0",
+]
