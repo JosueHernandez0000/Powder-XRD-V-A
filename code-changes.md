@@ -45,27 +45,4 @@ Created `requirements.txt` with minimum version pins for the 8 required packages
 
 After the deconvolution loop and post-processing (intensity filter), `df_all_fits` is saved to `data/output/{session_id}_fit_results.csv`. The directory is created at runtime with `mkdir(parents=True, exist_ok=True)`. A `.gitkeep` file was added to `data/output/` so the directory structure is preserved in version control.
 
----
 
-**Date:** 2026-03-11 ~21:00 UTC
-**Files modified:** `README.md`, `README1.md`
-**Folder moved:** `raw_xy_data/` -> `data/raw_xy_data/`
-
----
-
-## Minor
-
-### Change 1 — Moved `raw_xy_data/` into `data/raw_xy_data/`
-
-Relocated the raw XRD data folder one level deeper under `data/` to consolidate all data directories (`data/output/`, `data/raw_xy_data/`) under a single parent.
-
-**Manual step required:** The folder move itself must be performed via bash:
-```bash
-mkdir -p "data" && mv "raw_xy_data" "data/raw_xy_data"
-```
-
-### Change 2 — Updated folder structure in README.md and README1.md
-
-Updated the directory tree diagram in both README files to reflect the new `data/raw_xy_data/` path. No other content was changed.
-
-**Note:** No hardcoded references to `raw_xy_data` were found in any Python source files (`XRD_Analysis_v2.5.py`, `XRD_Analysis_v2.5_nofigshow.py`, `Version control/XRD_Analysis_v2.*.py`). The application uses a file dialog (`tkinter.filedialog.askopenfilename`) for file selection -- there is no `initialdir` set to `raw_xy_data` in any of these files.
